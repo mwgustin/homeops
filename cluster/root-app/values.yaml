@@ -131,6 +131,10 @@ apps:
     namespace: default
     path: cluster/apps/kutt
 
+  - name: redlib
+    namespace: default
+    path: cluster/apps/redlib
+
   - name: discord-activity-bot
     namespace: default
     path: cluster/apps/discord-activity-bot
