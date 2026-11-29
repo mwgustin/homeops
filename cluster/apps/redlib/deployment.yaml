@@ -23,7 +23,8 @@ spec:
           type: RuntimeDefault
       containers:
         - name: redlib
-          image: quay.io/redlib/redlib:latest
+          image: ghcr.io/polak14/redlib:latest
+          # image: quay.io/redlib/redlib:latest
           ports:
             - name: http
               containerPort: 8080
